@@ -1254,7 +1254,8 @@ Faculty of Information Technology
 University of Jyväskylä  
 Finland  
 
-Email: soumen.s.atta@jyu.fi
+Institutional email: [soumen.s.atta@jyu.fi](mailto:soumen.s.atta@jyu.fi)  
+Alternative email: [soumen.atta@gmail.com](mailto:soumen.atta@gmail.com)
 
 ---
 
