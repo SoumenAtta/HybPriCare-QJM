@@ -11,7 +11,7 @@ the current authoritative licence terms.
 The compilation, selection, arrangement, documentation, and author-created
 derived content of HybPriCare-QJM are licensed under the Creative Commons
 Attribution 4.0 International licence (CC BY 4.0), but only to the extent that
-the author holds copyright or database rights in those materials:
+the dataset creators hold copyright or database rights in those materials:
 
 https://creativecommons.org/licenses/by/4.0/
 

@@ -2,7 +2,7 @@
 
 ## Study Area: NHS Lincolnshire Integrated Care Board (QJM), England
 
-**Author:** Soumen Atta  
+**Authors:** Soumen Atta and Michael Emmerich  
 **Affiliation:** Faculty of Information Technology, University of Jyväskylä, Finland  
 **Version:** 1.0  
 **First public release date:** 2026-11-25  
@@ -13,7 +13,7 @@
 
 This versioned, data-only package is the common release package for GitHub
 and Zenodo. Use the Zenodo DOI as the archival identifier and the GitHub
-repository for versioned access to the same files. The first public release
+repository for access to the data and documentation. The first public release
 date above refers to the dataset release, not the historical source
 snapshots or dataset-construction date.
 
@@ -32,7 +32,7 @@ HybPriCare-QJM integrates information from several publicly available administra
 
 ### Independence and institutional disclaimer
 
-HybPriCare-QJM is an independent research dataset developed by the author from publicly available administrative and geospatial data. It was not produced, commissioned, sponsored, endorsed, or validated by NHS Lincolnshire Integrated Care Board, NHS England, NHS Business Services Authority, the Office for National Statistics, Ofcom, Ordnance Survey, or any other healthcare or data-provider organization. References to NHS Lincolnshire Integrated Care Board and the code `QJM` identify the geographical study area and its official administrative designation only. The views, assumptions, derived indicators, candidate-site definitions, and interpretations contained in HybPriCare-QJM are those of the author and should not be attributed to the organizations that published the underlying source data.
+HybPriCare-QJM is an independent research dataset constructed from publicly available administrative and geospatial data. It was not produced, commissioned, sponsored, endorsed, or validated by NHS Lincolnshire Integrated Care Board, NHS England, NHS Business Services Authority, the Office for National Statistics, Ofcom, Ordnance Survey, or any other healthcare or data-provider organization. References to NHS Lincolnshire Integrated Care Board and the code `QJM` identify the geographical study area and its official administrative designation only. The views, assumptions, derived indicators, candidate-site definitions, and interpretations contained in HybPriCare-QJM are those of the dataset authors and should not be attributed to the organizations that published the underlying source data.
 
 The final dataset contains:
 
@@ -126,10 +126,11 @@ HybPriCare-QJM/
 
 ### Getting started
 
-Download the GitHub repository using **Code > Download ZIP**, or download the
-dataset files from the Zenodo record. For reproducible
-reuse, select the versioned `v1.0` GitHub release/tag or the corresponding
-Zenodo version rather than relying on a changing default branch.
+Download the dataset from the [GitHub repository](https://github.com/SoumenAtta/HybPriCare-QJM)
+using **Code > Download ZIP**, or download the files from the
+[Zenodo record](https://doi.org/10.5281/zenodo.22232373). For version-specific
+reuse, use the Zenodo DOI rather than relying on a changing GitHub default
+branch. When using the GitHub copy, record the commit identifier.
 
 After extraction, open the directory containing `README.md` and `data/`. Read
 `DATA_DICTIONARY.md` for variable definitions and `LICENSES.md` for the dataset
@@ -1109,7 +1110,7 @@ intervention during dataset construction.
 
 Registered-patient demand is represented through publicly available aggregate information.
 
-No ethical review was sought because the author determined that none of the
+No ethical review was sought because Soumen Atta determined that none of the
 applicable criteria requiring prior ethical review were triggered. Informed
 consent was not applicable because no participants were recruited and no
 individual-level patient data were collected or processed.
@@ -1142,7 +1143,7 @@ The repository does not redistribute all upstream national source files.
 
 This licence applies to the compilation, selection, arrangement,
 documentation, and author-created derived content of HybPriCare-QJM only to
-the extent that the author holds copyright or database rights in those
+the extent that the dataset creators hold copyright or database rights in those
 materials. It does not replace, restrict, or supersede the licences,
 attribution requirements, or other rights associated with the underlying
 source data. Names and marks appearing in the documentation identify public
@@ -1191,23 +1192,28 @@ Missing road-distance pairs:      0
 
 Future corrections or extensions should be released under a new version number rather than silently replacing the v1.0 data.
 
+**Documentation correction (2026-11-28):** Authorship and citation metadata
+were updated to include Michael Emmerich. Download instructions were updated
+to refer to the GitHub repository rather than the former release/tag. All
+CSV data and scientific metadata remain unchanged.
+
 ---
 
 ## 21. Citation
 
 If you use HybPriCare-QJM in academic research, cite the dataset version used
 with its Zenodo DOI. In studies using the GitHub copy, also identify the
-release tag or commit identifier.
+repository URL and commit identifier.
 
 ### Zenodo archival citation
 
-> Atta, S. (2026). *HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis*. Zenodo. https://doi.org/10.5281/zenodo.22232373
+> Atta, S., & Emmerich, M. (2026). *HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis* (Version 1.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22232373
 
 ### BibTeX
 
 ```bibtex
 @dataset{atta2026hybpricare,
-  author    = {Atta, Soumen},
+  author    = {Atta, Soumen and Emmerich, Michael},
   title     = {HybPriCare-QJM v1.0: An Integrated Geospatial Dataset for Hybrid Primary-Care Network Design and Digital Vulnerability Analysis},
   year      = {2026},
   publisher = {Zenodo},

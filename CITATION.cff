@@ -5,6 +5,12 @@ type: dataset
 authors:
   - family-names: Atta
     given-names: Soumen
+    orcid: "https://orcid.org/0000-0001-7492-5602"
+    affiliation: "Faculty of Information Technology, University of Jyv\u00e4skyl\u00e4, Finland"
+  - family-names: Emmerich
+    given-names: Michael
+    orcid: "https://orcid.org/0000-0002-7342-2090"
+    affiliation: "Faculty of Information Technology, University of Jyv\u00e4skyl\u00e4, Finland"
 version: "1.0"
 license: CC-BY-4.0
 date-released: "2026-11-25"
